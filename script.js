@@ -208,7 +208,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const resetSimBtn = document.getElementById("reset-sim");
 
     // Initialize mock database state
- const initialSlots = [
+const initialSlots = [
     { id: "A1", reserved: false, type: "VIP" },
     { id: "A2", reserved: false, type: "Standard" },
     { id: "A3", reserved: false, type: "EV Charging" },
