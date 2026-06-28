@@ -208,17 +208,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const resetSimBtn = document.getElementById("reset-sim");
 
     // Initialize mock database state
-    const initialSlots = [
-        { id: "A1", reserved: true, type: "VIP" },
-        { id: "A2", reserved: false, type: "Standard" },
-        { id: "A3", reserved: false, type: "EV Charging" },
-        { id: "A4", reserved: true, type: "Standard" },
-        { id: "B1", reserved: false, type: "Standard" },
-        { id: "B2", reserved: false, type: "EV Charging" },
-        { id: "B3", reserved: true, type: "Standard" },
-        { id: "B4", reserved: false, type: "VIP" }
-    ];
-
+ const initialSlots = [
+    { id: "A1", reserved: false, type: "VIP" },
+    { id: "A2", reserved: false, type: "Standard" },
+    { id: "A3", reserved: false, type: "EV Charging" },
+    { id: "A4", reserved: false, type: "Standard" },
+    { id: "B1", reserved: false, type: "Standard" },
+    { id: "B2", reserved: false, type: "EV Charging" },
+    { id: "B3", reserved: false, type: "Standard" },
+    { id: "B4", reserved: false, type: "VIP" }
+];
     let currentSlots = JSON.parse(JSON.stringify(initialSlots));
 
     function renderParkingLot() {
